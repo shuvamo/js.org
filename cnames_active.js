@@ -1204,7 +1204,7 @@ var cnames_active = {
   "fld-grd": "mrksbnch.github.io/fld-grd",
   "flightpkg": "cname.vercel-dns.com", // noCF
   "flipnote": "jaames.github.io/flipnote.js",
-  "flappybird": shuvamo.github.io
+  "flappybird": "shuvamo.github.io/flappy-bird",
   "flood": "flood.jesec.io", // noCF
   "floppy": "hosting.gitbook.io", // noCF
   "flor": "florplayer.github.io",
